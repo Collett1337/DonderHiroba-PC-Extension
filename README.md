@@ -15,17 +15,19 @@
 
 ## インストール（Windows / Chrome 116以降）
 
-リリース登録後、以下の手順で導入できます。
+以下の手順で導入できます。
 
-1. [Releases](https://github.com/Collett1337/DonderHiroba-PC-Extension/releases) から v0.2.1 を開き、Assets の `GPT_DonderHiroba_PC_Extension_v0_2_1_Feedback.zip` をダウンロードします。GitHub が自動生成する Source code.zip ではありません。
+1. [Releases](https://github.com/Collett1337/DonderHiroba-PC-Extension/releases) から v0.2.1 を開き、Assets の `DonderHiroba_PC_Extension_v0_2_1.zip` をダウンロードします。GitHub が自動生成する Source code.zip ではありません。
 2. ZIPを固定の保存場所へ展開します。
 3. Chromeのアドレスバーに `chrome://extensions/` と入力します。
 4. デベロッパー モードをONにし、「パッケージ化されていない拡張機能を読み込む」を押します。
-5. 展開した `DonderHiroba_PC_Extension_v0_1_0` フォルダ（manifest.json がある階層）を選択します。
+5. 展開した拡張機能フォルダ（`manifest.json` が直下にある階層）を選択します。
 6. 初回検証時は同様のサイト改造拡張機能を無効化し、[ドンだーひろば](https://donderhiroba.jp/index.php) を開きます。
 7. 拡張機能アイコンをクリックし、サイドパネルを開きます。
 
 ## 更新
+
+配布ZIPの命名規則は `DonderHiroba_PC_Extension_v0_2_1.zip` の形式とし、先頭に `GPT_` を付けません。バージョンごとに末尾のバージョン番号を更新します。
 
 GitHub配布版には自動アップデート機能がありません。最新版のZIPを取得し、現在の拡張機能フォルダをバックアップしてから、同じ場所の内容を新版に差し替えます。Chromeの拡張機能管理画面で当該拡張機能の再読み込みを行い、ドンだーひろばを再読み込みします。同じ拡張機能IDを維持するため、アンインストールや別フォルダでの二重登録は避けてください。
 
