@@ -1,7 +1,7 @@
 {
-  "schema": 2,
-  "version": "20261202T083237Z",
-  "file": "snapshots/20261202T083237Z.json",
-  "sha256": "b9f3f4d612795460b2514b5d0f11456cae2950309c62fb50628e096903904fee",
-  "bytes": 1114277
+  "schema": 1,
+  "version": "20261202T133652Z",
+  "file": "snapshots/20261202T133652Z.json",
+  "sha256": "bbdb4d16c72393e76b01fcb3082c900ed50bb1c70ca0c04963a299718926e544",
+  "bytes": 2439815
 }
